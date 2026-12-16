@@ -6,8 +6,8 @@ class TwinHarness < Formula
   # Assets live in DrizzDev/releases, the same public repo drizz publishes
   # to, so the source repo can stay private. The tag carries the tool name
   # because plain v0.1.x in that repo belongs to drizz.
-  url "https://github.com/DrizzDev/releases/releases/download/twin-harness-v0.11.31/twin_harness-0.11.31.tar.gz"
-  sha256 "171ee6f64c7275778640b43a4936ece83e316400f8976abad06fc25bb2274c8f"
+  url "https://github.com/DrizzDev/releases/releases/download/twin-harness-v0.11.32/twin_harness-0.11.32.tar.gz"
+  sha256 "54a1822bed7c157d41d5a5dcebc5918f7c2eb32d9e7ffe9274b909e33d5554b0"
   # Business Source License 1.1: LICENSE and NOTICE inside the tarball.
   license "BUSL-1.1"
 
@@ -62,8 +62,8 @@ class TwinHarness < Formula
   end
 
   resource "twin-core" do
-    url "https://github.com/DrizzDev/releases/releases/download/twin-harness-v0.11.31/twin_core-0.11.31.tar.gz"
-    sha256 "c8142c6cbea9a08a62356e4c0d4a6bb580290be534e16e01d7dea89892b0bce6"
+    url "https://github.com/DrizzDev/releases/releases/download/twin-harness-v0.11.32/twin_core-0.11.32.tar.gz"
+    sha256 "06aacbf7ca2e09887c2da29f64fd13abf15b4cc1722574eef371eedc75ff2e79"
   end
 
   BUILD_TOOLS = %w[hatchling packaging pathspec pluggy tomlkit trove-classifiers].freeze
